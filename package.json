@@ -1,0 +1,13 @@
+{
+  "name": "subscription-cycler",
+  "version": "0.0.1",
+  "description": "Subscription Cycler",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
